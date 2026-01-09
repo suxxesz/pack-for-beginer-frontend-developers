@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название сайта</title>
+</head>
+<body>
+    <style>
+        body{
+            behavior: smooth;
+            background: rgb(236, 232, 232);
+        }
+        .box-button{
+            width: 400px;
+            height: 350px;
+            overflow: hidden;;
+            text-align: center;
+            outline: 2px solid skyblue;
+            background-color: rgb(108, 98, 117);
+            transition: 2s ease-in-out ;
+            font-size: 24px;
+            border-radius: 16px;
+        }
+        .box-button:hover{
+            transform: translateY(100px);
+            opacity: 0.9;
+            cursor: pointer;
+            border-radius: 106px;
+            border: 6px outset rgb(120, 47, 183);
+        }
+        .customization__wrapper {
+            padding-top: 40px;
+            display: flex;
+            flex-direction: row;
+            justify-self: center;
+            gap: 10px;
+            width: 400px;
+            height: 100px;
+        }
+        .result{
+            font-size: large;
+            font-weight: 800px;
+        }
+        .result__wrapper {
+        width: 200px;
+        height: 100px;
+        margin-top: 30px;
+        }
+        .button{
+            width: 100px;
+            height: 50px;
+            background: rgb(220, 100, 100) ;
+            border: 2px outset crimson;
+            border-radius: 16px;
+            padding-inline-start: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            will-change: scroll-position;
+            transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+        }
+        .add-button__wrapper {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+            width: fit-content;
+            height: fit-content;
+            background: rgb(250, 215, 215);
+            padding: 30px;
+        }
+        .preloader{
+            position: fixed;
+            z-index: calc(infinity);
+            inset: 0;
+            background-color: rebeccapurple;
+            animation-name: fade--in ;
+            animation-duration:  3s ;
+            animation-iteration-count: 1 ;
+            opacity: 0;
+            pointer-events: none;
+        }
+        .preloader__in {
+            position: absolute;
+            inset: 0;
+            background-color: rgb(150, 153, 51);
+            animation-name: circle ;
+            animation-duration:  3s ;
+            animation-iteration-count: 1 ;
+            clip-path: circle(75%);
+        }
+        @keyframes fade--in {
+            0% {opacity: 1;}
+            80%{ opacity: 1;}
+            100% {opacity: 0;}
+        }
+        @keyframes circle {
+            0% {clip-path: circle(75%);}
+            80%{ clip-path: circle(25%);}
+            100% {clip-path: circle(75%);}
+        }
+        .input--pole{
+            border: none;
+        }
+        form{
+            width: 800px;
+            height: 800px;
+        }
+        .red-input{
+            border:2px solid red;
+        }
+        .textsa {
+            color: red;
+        }
+    </style>
+    <main>
+        <button type="button" , role="menubar">
+            
+        </button>
+    </main>
+    <button class="box-button" type="button">Привет!</button>
+    <div class="customization__wrapper">
+        <button class="button-collor">Поменять цвет</button>
+        <div class="add-button__wrapper">
+            <div>
+            <button class="button-add"> Добавить такой же элемент</button>
+            <button class="button-remove"> Удалить 1 элемент</button>
+            </div>            
+            <div><button class="button remove-button">Удалить все элементы</button></div>
+        </div>
+    </div>
+    <div class="result__wrapper">Результат: <p class="result"></p> </div>
+    <section class="section"></section>
+    <div class="preloader">
+        <div class="preloader__in"></div>
+    </div>
+    <form action="">
+        <fieldset>
+        <legend id="name"><a href="#name1">Форма</a></legend>
+        <label for="name">Имя:</label>
+        <input type="text" id="name" name="name" required placeholder="Введите ваше имя" inputmode="text" class="input--pole"/>
+        <p class="textsa"></p>
+      </fieldset>
+      </form>
+</body>
+<footer>
+    <script src="scriptprov.js" type="module"></script>
+    <script src="importedscript.js" type="module"></script>
+    <script src="JS/JS-Dom/anim.js" ></script>
+</footer>
+</html>

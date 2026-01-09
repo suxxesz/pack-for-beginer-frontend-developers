@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .draggable {
+            position: absolute;
+            z-index: 1;
+            cursor: grab;
+            touch-action: none;
+            transition-property:scale , opacity;
+            transition-duration: 0.2;
+            opacity: 1;
+            width: 200px;
+            height: 200px;
+        }
+        .draggable.is-dragging {
+            cursor: grabbing;
+            opacity: 0.5;
+            scale: 1.05;
+        }
+    </style>
+    <div>
+        <img src="STUDY/pictures/cutcat.jpg" alt="" data-js-dnd class="dragable">
+    </div>
+    <div>
+        <img src="STUDY/pictures/cutcat.jpg" alt="" data-js-dnd class="dragable" >
+    </div>
+    <div>
+        <img src="STUDY/pictures/cutcat.jpg" alt="" data-js-dnd" class="dragable" >
+    </div>
+    <div>
+        <img src="STUDY/pictures/cutcat.jpg" alt="" class="cat" class="dragable">
+    </div>
+</body>
+<script src="drag&drop.js" defer></script>
+</html>
