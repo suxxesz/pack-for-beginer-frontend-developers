@@ -1,4 +1,4 @@
-def test_func(word):
+def test_func(word = "Hello"):
     print("word", end="")
     print('!')
     #pass # - nothing happend
